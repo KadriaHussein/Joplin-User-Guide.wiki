@@ -23,8 +23,7 @@ Before you begin, make sure you have:
 
 4. In the **Choose Installation Options** window, select **Only for me (PC)** to install Joplin for your Windows user account. Alternatively, select **Anyone who uses this computer (all users)** to make it available to all users.
 
-<img width="650" alt="Joplin Setup installation options showing Only for me (PC) selected and the Install button highlighted.
- Copy" src="https://github.com/user-attachments/assets/02bf43f6-8e3c-4944-91d5-9cb737e14b41" />
+<img width="650" alt="Joplin Setup installation options showing Only for me (PC) selected and the Install button highlighted" src="https://github.com/user-attachments/assets/02bf43f6-8e3c-4944-91d5-9cb737e14b41" />
 
    *Figure 1. Joplin installation options showing the selected user scope (1) and Install button (2).*
 
@@ -53,3 +52,7 @@ In the installation shown in Figures 1 and 2, Joplin Desktop 3.7.22 was installe
 The **Run Joplin** option was kept selected, so Joplin opened after clicking **Finish**.
 
 The application was then ready for creating and organizing notes.
+
+## Related topics
+
+- [[What Is Joplin]]
