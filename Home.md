@@ -21,7 +21,7 @@ The topics are organized around a beginner's learning journey, with API document
 
 Learn what Joplin is and how to install it on Windows.
 
-- What Is Joplin? (Concept)
+- What Is Joplin (Concept)
 - How to Install Joplin on Windows (Task)
 
 ### Organizing Your Notes
