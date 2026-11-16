@@ -26,20 +26,25 @@ Before you begin:
 
 5. Check that the note appears in the notes list of the selected notebook.
 
+> **Note:** Joplin saves your note automatically as you type. There's no Save button.
+
 ## Result
 
 The new note is created in the selected notebook. You can select it from the notes list to view or edit its contents.
 
 ## Example
 
-To keep lecture material organized, select the **Software Documentation** notebook and create a note named **Lecture Notes**.
+To keep lecture material organized, select the **Software Documentation** notebook and create a note named **Lecture Notes**. In the note editor, enter:
 
-In the note editor, enter:
-
-Introduction to Software Documentation
-
-Software documentation helps users understand software features and complete tasks.
-
-It includes concept topics, task instructions, and reference information.
+> Introduction to Software Documentation
+>
+> Software documentation helps users understand software features and complete tasks.
+>
+> It includes concept topics, task instructions, and reference information.
 
 Figure 1 shows the completed note in the Software Documentation notebook.
+
+## Related topics
+
+- [[What Is Joplin]]
+- [[How to Install Joplin on Windows]]
