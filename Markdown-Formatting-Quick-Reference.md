@@ -5,6 +5,10 @@ Use this reference to find common Markdown formatting syntax when writing notes 
 
 Markdown uses simple characters to format text, create lists, insert links, and organize information. The examples below show the syntax to enter in a note.
 
+<img width="860" alt="Joplin Desktop in split view, showing Markdown syntax in the left editor (1) and the corresponding formatted output in the right preview (2), including headings, lists, a checkbox, and a hyperlink" src="https://github.com/user-attachments/assets/6cb346f4-7c28-47b7-abae-55a47c10811f" />
+
+Figure 1. Markdown syntax in the Joplin editor (1) and its formatted output in the preview (2).
+ 
 ## Text Formatting
 
 | Format | Markdown syntax | Result |
