@@ -21,21 +21,39 @@ The topics are organized around a beginner's learning journey, with API document
 
 Learn what Joplin is and how to install it on Windows.
 
+- What Is Joplin? (Concept)
+- How to Install Joplin on Windows (Task)
+
 ### Organizing Your Notes
 
 Create and organize notebooks, notes, and tags.
+
+- Notebooks, Notes and Tags (Concept)
+- How to Create a Notebook (Task)
+- How to Create a Note (Task)
+- How to Add Tags to a Note (Task)
 
 ### Writing and Finding Notes
 
 Learn to write, format, and search your notes.
 
+- How to Format a Note with Markdown (Task)
+- How to Search Your Notes (Task)
+- Markdown Formatting Quick Reference (Reference)
+- Joplin Keyboard Shortcuts (Reference)
+
 ### Keeping Your Notes Safe
 
 Learn how to export your notes.
 
+- How to Export Your Notes (Task)
+
 ### For Developers
 
-Explore the Joplin Data API reference for retrieving and creating notes.
+Learn how to access the Joplin Data API and use its endpoints to retrieve and create notes.
+
+- How to Enable the Joplin Data API (Task)
+- Joplin Data API Reference (SwaggerHub)
 
 ## About This Guide
 
