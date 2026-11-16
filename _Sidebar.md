@@ -8,7 +8,7 @@
 - [How to Create a Note](How-to-Create-a-Note)
 
 ### Writing and Finding Notes
-*Topics coming soon*
+- [Markdown Formatting Quick Reference](Markdown-Formatting-Quick-Reference)
 
 ### Keeping Your Notes Safe
 *Topics coming soon*
