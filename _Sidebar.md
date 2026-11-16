@@ -1,17 +1,16 @@
-
 **[Home](Home)**
 
-### Getting started
-Topics coming soon
+### Getting Started
+- [What Is Joplin](What-Is-Joplin)
 
-### Organizing your notes
-Topics coming soon
+### Organizing Your Notes
+*Topics coming soon*
 
-### Writing and finding notes
-Topics coming soon
+### Writing and Finding Notes
+*Topics coming soon*
 
-### Keeping your notes safe
-Topics coming soon
+### Keeping Your Notes Safe
+*Topics coming soon*
 
-### For developers
-API reference coming soon
+### For Developers
+*API reference coming soon*
