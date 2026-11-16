@@ -36,3 +36,7 @@ You could create a notebook named **Software Documentation** and add three notes
 You could also assign a **Revision** tag to Lecture Notes to identify material you want to review later.
 
 Figure 1 illustrates this example, showing how Joplin keeps related notes together and uses tags to support organization across notebooks.
+
+## Related topics
+
+- [[How to Install Joplin on Windows]]
