@@ -64,3 +64,7 @@ This creates a table with two columns: **Topic** and **Status**.
 - Some advanced Markdown features depend on plugins or application settings.
 
 For additional syntax and supported features, see the [official Joplin Markdown Guide](https://joplinapp.org/help/apps/markdown/).
+
+## Related topics
+
+- [[How to Create a Note]]
