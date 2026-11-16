@@ -7,7 +7,7 @@ Markdown uses simple characters to format text, create lists, insert links, and 
 
 <img width="860" alt="Joplin Desktop in split view, showing Markdown syntax in the left editor (1) and the corresponding formatted output in the right preview (2), including headings, lists, a checkbox, and a hyperlink" src="https://github.com/user-attachments/assets/6cb346f4-7c28-47b7-abae-55a47c10811f" />
 
-Figure 1. Markdown syntax in the Joplin editor (1) and its formatted output in the preview (2).
+*Figure 1. Markdown syntax in the Joplin editor (1) and its formatted output in the preview (2).*
  
 ## Text Formatting
 
@@ -23,7 +23,7 @@ Figure 1. Markdown syntax in the Joplin editor (1) and its formatted output in t
 | Blockquote | `> Important information` | Quoted text |
 | Horizontal rule | `---` | Divider between sections |
 
-**Note:** Add a space after the `#` character when creating headings. Enter a horizontal rule on a separate line.
+> **Note:** Add a space after the `#` character when creating headings. Enter a horizontal rule on a separate line.
 
 ## Lists and Checkboxes
 
@@ -63,7 +63,8 @@ This creates a table with two columns: **Topic** and **Status**.
 ## Notes About Markdown in Joplin
 
 - Joplin supports CommonMark syntax along with additional Markdown features.
-- Some formatting may appear directly in the Markdown editor instead of displaying the raw Markdown characters.
+- In the Markdown editor, formatting such as headings and bold text is shown as you type, while the Markdown characters stay visible.
+- To see the formatted note next to your text, press **Ctrl+L** until the editor and the preview appear side by side.
 - Joplin also provides a Rich Text editor, which lets you apply formatting visually.
 - Some advanced Markdown features depend on plugins or application settings.
 
