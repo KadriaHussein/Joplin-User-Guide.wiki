@@ -11,7 +11,7 @@ The guide also provides a separate API reference for developers working with the
 
 ## Where to Start
 
-If you're new to Joplin, begin with [[What Is Joplin]], then follow [[How to Install Joplin on Windows]] and **How to Create a Note**.
+If you're new to Joplin, begin with [[What Is Joplin]], then follow [[How to Install Joplin on Windows]] and [[How to Create a Note]].
 
 ## Documentation Structure
 
@@ -30,7 +30,7 @@ Create and organize notebooks, notes, and tags.
 
 - Notebooks, Notes and Tags (Concept)
 - How to Create a Notebook (Task)
-- How to Create a Note (Task)
+- [[How to Create a Note]] (Task)
 - How to Add Tags to a Note (Task)
 
 ### Writing and Finding Notes
