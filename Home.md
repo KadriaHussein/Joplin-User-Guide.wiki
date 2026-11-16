@@ -39,7 +39,7 @@ Learn to write, format, and search your notes.
 
 - How to Format a Note with Markdown (Task)
 - How to Search Your Notes (Task)
-- Markdown Formatting Quick Reference (Reference)
+- [[Markdown Formatting Quick Reference]] (Reference)
 - Joplin Keyboard Shortcuts (Reference)
 
 ### Keeping Your Notes Safe
