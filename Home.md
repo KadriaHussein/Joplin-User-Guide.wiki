@@ -1,4 +1,4 @@
-Welcome to the Joplin-User-Guide wiki!
+Welcome to the **Joplin User Guide**.
 
 This guide helps new users get started with Joplin Desktop on Windows. It provides practical instructions for creating, organizing, finding, and exporting notes.
 
