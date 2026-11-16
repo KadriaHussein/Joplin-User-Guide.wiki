@@ -2,6 +2,7 @@
 
 ### Getting Started
 - [What Is Joplin](What-Is-Joplin)
+- [How to Install Joplin on Windows](How-to-Install-Joplin-on-Windows)
 
 ### Organizing Your Notes
 *Topics coming soon*
