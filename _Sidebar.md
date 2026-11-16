@@ -5,7 +5,7 @@
 - [How to Install Joplin on Windows](How-to-Install-Joplin-on-Windows)
 
 ### Organizing Your Notes
-*Topics coming soon*
+- [How to Create a Note](How-to-Create-a-Note)
 
 ### Writing and Finding Notes
 *Topics coming soon*
