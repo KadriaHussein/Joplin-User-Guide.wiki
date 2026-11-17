@@ -53,7 +53,7 @@ Learn how to export your notes.
 Learn how to access the Joplin Data API and use its endpoints to retrieve and create notes.
 
 - How to Enable the Joplin Data API (Task)
-- Joplin Data API Reference (SwaggerHub)
+- [Joplin Data API Reference](https://app.swaggerhub.com/apis/freelance-38c-f17/Joplin-Data-API/1.0.0) (SwaggerHub)
 
 ## About This Guide
 
