@@ -1,5 +1,3 @@
-# How to Create a Notebook
-
 ## Summary
 
 Create a notebook in Joplin Desktop for Windows to organize notes about a particular subject.
@@ -18,7 +16,7 @@ Before you begin:
 4. Confirm the dialog to create the notebook.
 5. Check that the notebook appears in the **NOTEBOOKS** list (2).
 
-<img width="600" height="441" alt="Joplin Desktop sidebar showing the New Notebook button (1) and the created Software Documentation notebook (2)" src="https://github.com/user-attachments/assets/b7a1ab3a-d1cb-4089-b23c-b98e5d052aa3" />
+<img width="600" alt="Joplin Desktop sidebar showing the New Notebook button (1) and the created Software Documentation notebook (2)" src="https://github.com/user-attachments/assets/b7a1ab3a-d1cb-4089-b23c-b98e5d052aa3" />
 
 *Figure 1. The new notebook button (1) and the Software Documentation notebook in the sidebar (2).*
 
