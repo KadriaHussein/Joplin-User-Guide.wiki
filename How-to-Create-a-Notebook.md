@@ -19,7 +19,7 @@ Before you begin:
 
 3. In the **Create notebook** window, enter a name in the **Title** field (1), such as **Software Documentation**.
 4. Click **OK** (2) to create the notebook.
-5. Check that the notebook appears in the **NOTEBOOKS** list (2).
+5. Check that the notebook appears in the **NOTEBOOKS** list (Figure 1, 2).
 
 <img width="800" alt="Joplin Desktop showing the Create notebook dialog, with the Title field (1) and OK button (2) highlighted" src="https://github.com/user-attachments/assets/8584adae-8205-460b-a3da-4ffd11e8dd1a" />
 
@@ -35,6 +35,6 @@ To keep course materials together, create a notebook named **Software Documentat
 
 ## Related topics
 
-- [What Is Joplin](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)
-- [How to Create a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)
-- [How to Add Tags to a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Add-Tags-to-a-Note)
+- [[What Is Joplin]]
+- [[How to Create a Note]]
+- [[How to Add Tags to a Note]]
