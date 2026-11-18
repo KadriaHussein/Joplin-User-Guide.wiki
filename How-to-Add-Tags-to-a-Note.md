@@ -48,9 +48,6 @@ After clicking **OK**, the **Review** tag appears below the note and under **TAG
 
 ## Related topics
 
-
-## Related topics
-
 - [What Is Joplin](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)
 - [How to Create a Notebook](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Notebook)
 - [How to Create a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)
