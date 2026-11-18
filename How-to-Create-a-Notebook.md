@@ -12,13 +12,18 @@ Before you begin:
 
 1. In the left sidebar, locate the **NOTEBOOKS** section.
 2. Click the **+** button beside **NOTEBOOKS** (1).
-3. In the new notebook dialog, enter a descriptive name, such as **Software Documentation**.
-4. Confirm the dialog to create the notebook.
-5. Check that the notebook appears in the **NOTEBOOKS** list (2).
 
 <img width="600" alt="Joplin Desktop sidebar showing the New Notebook button (1) and the created Software Documentation notebook (2)" src="https://github.com/user-attachments/assets/b7a1ab3a-d1cb-4089-b23c-b98e5d052aa3" />
 
 *Figure 1. The new notebook button (1) and the Software Documentation notebook in the sidebar (2).*
+
+3. In the **Create notebook** window, enter a name in the **Title** field (1), such as **Software Documentation**.
+4. Click **OK** (2) to create the notebook.
+5. Check that the notebook appears in the **NOTEBOOKS** list (2).
+
+<img width="800" alt="Joplin Desktop showing the Create notebook dialog, with the Title field (1) and OK button (2) highlighted" src="https://github.com/user-attachments/assets/8584adae-8205-460b-a3da-4ffd11e8dd1a" />
+
+*Figure 2. Enter the notebook name in the Title field (1), then click OK (2).*
 
 ## Result
 
