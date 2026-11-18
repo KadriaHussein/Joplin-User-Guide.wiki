@@ -19,7 +19,7 @@ Before you begin:
 
 3. In the **Create notebook** window, enter a name in the **Title** field (1), such as **Software Documentation**.
 4. Click **OK** (2) to create the notebook.
-5. Check that the notebook appears in the **NOTEBOOKS** list (Figure 1, 2).
+5. Check that the notebook appears in the **NOTEBOOKS** list, as shown in Figure 1 (2).
 
 <img width="800" alt="Joplin Desktop showing the Create notebook dialog, with the Title field (1) and OK button (2) highlighted" src="https://github.com/user-attachments/assets/8584adae-8205-460b-a3da-4ffd11e8dd1a" />
 
