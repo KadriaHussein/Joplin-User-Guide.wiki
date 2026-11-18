@@ -20,7 +20,7 @@ Before you begin:
 5. Close the tag dialog if it remains open.
 6. Check that the **Revision** tag appears at the bottom of the note (3).
 
-[Insert Figure 1 here]
+<img width="800" alt="Joplin Desktop showing the selected Lecture Notes note (1), the Add Tags control (2), and the applied Revision tag (3)" src="https://github.com/user-attachments/assets/2b397759-b722-4d51-b077-d9104b85214e" />
 
 *Figure 1. Select the note (1), use the add-tags control (2), and check that the Revision tag is attached (3).*
 
@@ -34,6 +34,6 @@ In the **Software Documentation** notebook, add the **Revision** tag to **Lectur
 
 ## Related topics
 
-- [[What Is Joplin](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)](What-Is-Joplin)
-- [[How to Create a Notebook](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Notebook)](How-to-Create-a-Notebook)
-- [[How to Create a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)](How-to-Create-a-Note)
+- [What Is Joplin](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)
+- [How to Create a Notebook](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Notebook)
+- [How to Create a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)
