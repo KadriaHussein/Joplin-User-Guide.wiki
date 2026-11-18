@@ -29,9 +29,9 @@ Learn what Joplin is and how to install it on Windows.
 Create and organize notebooks, notes, and tags.
 
 - Notebooks, Notes and Tags (Concept)
-- How to Create a Notebook (Task)
+- [[How to Create a Notebook]] (Task)
 - [[How to Create a Note]] (Task)
-- How to Add Tags to a Note (Task)
+- [[How to Add Tags to a Note]] (Task)
 
 ### Writing and Finding Notes
 
