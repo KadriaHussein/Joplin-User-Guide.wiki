@@ -1,50 +1,40 @@
-
 ## Summary
 
-Create a note in Joplin Desktop for Windows to record and organize information within a notebook.
+Add a tag to a note in Joplin Desktop for Windows to group related notes and find them across different notebooks.
 
 ## Prerequisites
 
-Before you begin:
-
-- Joplin Desktop must be installed and open.
-- You must have a notebook where you want to create the note.
+- Joplin Desktop is installed and open.
+- You have at least one note. The following steps use **Markdown Formatting Examples** in the **Software Documentation** notebook.
 
 ## Steps
 
-1. In the **Notebooks** panel, select the notebook where you want to create your note (1).
+1. In the left sidebar, select the **Software Documentation** notebook.
+2. In the note list, select **Markdown Formatting Examples**.
+3. At the bottom of the note editor, click **Click to add tags...**.
+4. In the **Add or remove tags** dialog, enter `Review` in the tag field (1).
+5. Select **Create "Review"** (2). If you are reusing an existing tag instead, select its name from the available options.
 
-2. Click **+ New note** at the top of the notes list (2).
+<img width="800" alt="Joplin Tag Dialog Overlay" src="https://github.com/user-attachments/assets/47e47873-71ca-408d-af6a-7a1a354b27c3" />
 
-3. Enter a descriptive title in the note title field (3).
+*Figure 1. Enter the tag name Review (1), then select Create "Review" (2).*
 
-4. Enter your content in the note editor (4).
+6. Close the dialog if it remains open, and check that the tag appears at the bottom of the selected note.
 
-<img width="650" alt="Annotated Joplin Desktop screenshot showing the Software Documentation notebook, New note button, Lecture Notes title field, and note editor, identified by numbers 1 through 4" src="https://github.com/user-attachments/assets/4dc1946c-a755-46fd-8bb3-b90275778a5d" />
+<img width="800" alt="Joplin Desktop displaying Lecture Notes selected in the note list (1), the add-tags control (2), and an existing Revision tag attached to the note (3)" src="https://github.com/user-attachments/assets/9e270d8b-8856-440a-bd28-402fdb0bba83" />
 
-   *Figure 1. Creating a note in Joplin: select a notebook (1), click New note (2), enter a title (3), and write the note content (4).*
-
-5. Check that the note appears in the notes list of the selected notebook.
-
-> **Note:** Joplin saves your note automatically as you type. There's no Save button.
+*Figure 2. Example of an applied tag: Lecture Notes is selected (1), the add-tags control is available (2), and the existing Revision tag appears below the note (3). This screenshot illustrates a different note from Figure 1.*
 
 ## Result
 
-The new note is created in the selected notebook. You can select it from the notes list to view or edit its contents.
+The selected note has a tag attached to it. The tag also appears under **TAGS** in the left sidebar, where you can select it to find other notes with the same tag.
 
 ## Example
 
-To keep lecture material organized, select the **Software Documentation** notebook and create a note named **Lecture Notes**. In the note editor, enter:
-
-> Introduction to Software Documentation
->
-> Software documentation helps users understand software features and complete tasks.
->
-> It includes concept topics, task instructions, and reference information.
-
-Figure 1 shows the completed note in the Software Documentation notebook.
+Use the **Review** tag for **Markdown Formatting Examples** to identify a note that needs checking. You can apply **Review** to other notes in any notebook. The separate **Lecture Notes** example in Figure 2 shows how an existing **Revision** tag appears after it has been attached to a note.
 
 ## Related topics
 
-- [[What Is Joplin]]
-- [[How to Install Joplin on Windows]]
+- [[What Is Joplin](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)
+- [[How to Create a Notebook](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Notebook)](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Notebook)
+- [[How to Create a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)
