@@ -32,9 +32,6 @@ To keep course materials together, create a notebook named **Software Documentat
 
 ## Related topics
 
-
-## Related topics
-
 - [What Is Joplin](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/What-Is-Joplin)
 - [How to Create a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Create-a-Note)
 - [How to Add Tags to a Note](https://github.com/KadriaHussein/Joplin-User-Guide/wiki/How-to-Add-Tags-to-a-Note)
