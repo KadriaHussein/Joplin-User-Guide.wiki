@@ -17,6 +17,8 @@ Before you begin:
 
 *Figure 1. The new notebook button (1) and the Software Documentation notebook in the sidebar (2).*
 
+   The **Create notebook** window opens.
+
 3. In the **Create notebook** window, enter a name in the **Title** field (1), such as **Software Documentation**.
 4. Click **OK** (2) to create the notebook.
 5. Check that the notebook appears in the **NOTEBOOKS** list, as shown in Figure 1 (2).
