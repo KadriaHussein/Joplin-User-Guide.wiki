@@ -1,53 +1,57 @@
 ## Summary
-
-Add a tag to a note in Joplin Desktop for Windows to organize related notes and find them across different notebooks.
-
+ 
+Add a tag to a note in Joplin Desktop for Windows to label it, so you can find related notes even when they are in different notebooks.
+ 
 ## Prerequisites
-
-- Joplin Desktop is installed and open.
-- You have at least one note.
-
+ 
+- Joplin Desktop is installed and open on your computer.
+- You have at least one note. To create one, see [[How to Create a Note]].
+ 
 ## Steps
+ 
+1. In the left sidebar, select the notebook that contains your note.
+   The notes list shows the notes in that notebook.
+2. In the notes list, select the note you want to tag.
+   The note opens in the editor.
+3. At the bottom of the editor, click **Click to add tags...**.
+   The **Add or remove tags** window opens.
+ 
+<img width="900" alt="Joplin Desktop with the Markdown Formatting Examples note open in the editor, and Click to add tags at the bottom of the editor" src="https://github.com/user-attachments/assets/913d2927-a6f9-4639-9973-a51e18b64c80" />
 
-1. In the left sidebar, open the notebook containing the note.
-2. Select the note you want to tag in the note list (1).
-3. At the bottom of the note editor, click **Click to add tags...** (2).
+ *Figure 1. The Click to add tags... control, at the bottom of the editor.*
+ 
+4. Enter a name for the tag, such as **Review**.
+   Below the field, Joplin shows the matching tags, or an option to create a new tag.
+ 
+<img width="900" alt="The Add or remove tags window at the top of Joplin Desktop, with Review entered in the tag field and the option Create Review below it" src="https://github.com/user-attachments/assets/87d03cf7-8f52-49de-a85d-c68d64b945a1" />
 
-<img width="800" alt="Joplin Desktop with the Markdown Formatting Examples note selected in the note list (1) and the Click to add tags control highlighted at the bottom of the editor (2)" src="https://github.com/user-attachments/assets/a18c414d-b975-4c82-8841-4a94ac792505" />
-
-*Figure 1. Select the note (1), then click Click to add tags... (2).*
-
-4. In the **Add or remove tags** dialog, enter a tag name (1).
-5. If the tag is new, select **Create "[tag name]"** (2). If the tag already exists, select it from the list.
-
-<img width="800" alt="Add or remove tags dialog with Review typed in the tag field (1) and the Create Review option highlighted (2)" src="https://github.com/user-attachments/assets/6787b7c6-5a9f-4c0a-8fbd-ad8278636543" />
-
-*Figure 2. Enter the tag name (1) and select Create "Review" (2) to add a new tag.*
-
-6. Once the tag appears as a selected label in the dialog (1), click **OK** (2) to confirm.
-
-<img width="800" alt="Add or remove tags dialog showing Review as a selected tag (1) and the OK button highlighted (2)" src="https://github.com/user-attachments/assets/3135da46-9c8c-4273-8b50-06e1d17f201b" />
-
-*Figure 3. Confirm the selected tag (1) by clicking OK (2).*
-
-7. Check that the tag appears below the selected note (2) and under **TAGS** in the left sidebar (3).
-
-<img width="800" alt="Joplin Desktop with Markdown Formatting Examples selected (1), the Review tag shown below the note (2), and Review listed under TAGS in the sidebar (3)" src="https://github.com/user-attachments/assets/f7388215-c2a9-4f5f-b6a1-bccb373606ff" />
-
-*Figure 4. The selected note (1) now displays the Review tag (2), which also appears under TAGS in the sidebar (3).*
-
+*Figure 2. The Add or remove tags window, with the option to create the Review tag.*
+ 
+5. If the tag is new, select the option to create it, for example **Create "Review"**. If the tag already exists, select it from the list.
+   The tag appears as a selected label in the window.
+ 
+<img width="900" alt="The Add or remove tags window, with Review shown as a selected tag and the OK and Cancel buttons" src="https://github.com/user-attachments/assets/410659aa-49f4-42fd-9712-8c2c8ab67526" />
+ 
+*Figure 3. The Review tag, selected in the Add or remove tags window.*
+ 
+6. Click **OK**.
+   The window closes. The tag appears below the note, and under **TAGS** in the left sidebar.
+ 
+<img width="900" alt="Joplin Desktop with the Markdown Formatting Examples note open. The Review tag appears at the bottom of the editor, and Review is listed under TAGS in the left sidebar" src="https://github.com/user-attachments/assets/cfe83757-2716-4c95-bc65-750489653e51" />
+ 
+*Figure 4. The Review tag below the note and under TAGS in the left sidebar.*
+ 
 ## Result
-
-The tag is attached to the selected note. Select a tag under **TAGS** in the left sidebar to display notes associated with it.
-
+ 
+Your note has the tag. To see all the notes that have this tag, select the tag under **TAGS** in the left sidebar.
+ 
 ## Example
-
-In the **Software Documentation** notebook, select **Markdown Formatting Examples** and create a tag named **Review**.
-
-After clicking **OK**, the **Review** tag appears below the note and under **TAGS** in the sidebar. You can apply the same tag to other notes, including notes in different notebooks.
-
+ 
+In the **Software Documentation** notebook, you select the **Markdown Formatting Examples** note and create a tag named **Review**. After you click **OK**, the **Review** tag appears below the note and under **TAGS** in the sidebar. You can add the same tag to other notes, even notes in other notebooks.
+ 
 ## Related topics
-
+ 
 - [[What Is Joplin]]
 - [[How to Create a Notebook]]
 - [[How to Create a Note]]
+ 
