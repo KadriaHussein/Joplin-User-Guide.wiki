@@ -21,7 +21,7 @@ Before you begin, make sure you have:
    The **Choose Installation Options** window opens.
 5. Select **Only for me (PC)** to install Joplin for your Windows account only. To install it for everyone who uses this computer, select **Anyone who uses this computer (all users)** instead.
  
-<img width="499" height="388" alt="The Choose Installation Options window of Joplin Setup, with Only for me (PC) selected and the Install and Cancel buttons at the bottom" src="https://github.com/user-attachments/assets/e6c23567-8ea1-43c8-93ae-5d0ee8b96549" />
+<img width="499" alt="The Choose Installation Options window of Joplin Setup, with Only for me (PC) selected and the Install and Cancel buttons at the bottom" src="https://github.com/user-attachments/assets/e6c23567-8ea1-43c8-93ae-5d0ee8b96549" />
 
 *Figure 1. The Choose Installation Options window, with Only for me (PC) selected.*
  
@@ -29,7 +29,7 @@ Before you begin, make sure you have:
    The **Completing Joplin Setup** window opens.
 7. To open Joplin straight away, leave **Run Joplin** selected.
  
-<img width="499" height="388" alt="The Completing Joplin Setup window, with the Run Joplin check box selected and the Finish button at the bottom" src="https://github.com/user-attachments/assets/251dc46f-f51f-4b60-94a2-5769d428144c" />
+<img width="499" alt="The Completing Joplin Setup window, with the Run Joplin check box selected and the Finish button at the bottom" src="https://github.com/user-attachments/assets/251dc46f-f51f-4b60-94a2-5769d428144c" />
  
 *Figure 2. The Completing Joplin Setup window, with Run Joplin selected.*
  
