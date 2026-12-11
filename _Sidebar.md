@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[Video: Create Your First Note](https://youtu.be/KETi-r-WyO0)**
+
 ### Getting Started
 - [[What Is Joplin]]
 - [[How to Install Joplin on Windows]]
