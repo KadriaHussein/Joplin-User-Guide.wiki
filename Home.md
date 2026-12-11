@@ -1,3 +1,14 @@
+Welcome to the **Joplin User Guide**.
+
+This guide helps you get started with Joplin Desktop on Windows. You learn how to create, organize, find, and export your notes.
+
+If you're a developer, you can also use the separate API reference for the Joplin Data API.
+
+## Who This Guide Is For
+
+- **If you're new to Joplin:** learn the essential features of Joplin Desktop on Windows.
+- **If you're a developer:** find reference documentation for selected Joplin Data API endpoints.
+
 ## Where to Start
 
 If you're new to Joplin, begin with [[What Is Joplin]], then follow [[How to Install Joplin on Windows]] and [[How to Create a Note]].
@@ -43,3 +54,11 @@ Turn on the Joplin Data API, and use its endpoints to read and create notes.
 
 - [[How to Enable the Joplin Data API]] (Task)
 - [Joplin Data API Reference](https://app.swaggerhub.com/apis/freelance-38c-f17/Joplin-Data-API/1.0.0) (SwaggerHub)
+
+## About This Guide
+
+This guide covers Joplin Desktop 3.7.22 for Windows. Every instruction and screenshot comes from testing the app.
+
+Written by Kadria Hussein as an individual project for the Software & API Documentation course (TCLoc Master's, University of Strasbourg).
+
+For more information about Joplin, visit the [official Joplin website](https://joplinapp.org).
