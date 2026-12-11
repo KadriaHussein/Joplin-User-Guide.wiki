@@ -12,13 +12,13 @@ Create a notebook in Joplin Desktop for Windows to keep all your notes about one
 2. Click the **+** button next to **NOTEBOOKS**.
    The **Create notebook** window opens.
  
-<img width="490" height="280" alt="The top of the Joplin Desktop window. In the left sidebar, a plus button appears next to the NOTEBOOKS heading, above the Software Documentation and Welcome! notebooks." src="https://github.com/user-attachments/assets/611f3875-b50b-42b3-906a-ce94ad4b356e" />
+<img width="490" alt="The top of the Joplin Desktop window. In the left sidebar, a plus button appears next to the NOTEBOOKS heading, above the Software Documentation and Welcome! notebooks." src="https://github.com/user-attachments/assets/611f3875-b50b-42b3-906a-ce94ad4b356e" />
 
 *Figure 1. The + button next to NOTEBOOKS, in the left sidebar.*
  
 3. In the **Title** field, enter a name for your notebook, such as **Software Documentation**.
  
-<img width="532" height="292" alt="The Create notebook window, with an empty Title field, Select emoji and Select file buttons under Icon, and the OK and Cancel buttons" src="https://github.com/user-attachments/assets/5bb8fe66-4819-4608-813d-5f3fd6759ffb" />
+<img width="532" alt="The Create notebook window, with an empty Title field, Select emoji and Select file buttons under Icon, and the OK and Cancel buttons" src="https://github.com/user-attachments/assets/5bb8fe66-4819-4608-813d-5f3fd6759ffb" />
 
  *Figure 2. The Create notebook window.*
  
