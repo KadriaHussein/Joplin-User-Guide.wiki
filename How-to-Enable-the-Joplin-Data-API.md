@@ -19,7 +19,7 @@ Turn on the Joplin Data API in Joplin Desktop for Windows, so your own scripts a
 *Figure 1. The Web Clipper options, before you enable the service.*
 
 3. Under **Step 1: Enable the clipper service**, click **Enable Web Clipper Service**.
-   The status changes to **Status: Started on port 41184**. If Windows Firewall asks, allow Joplin to listen on this port.
+   The status shows that the service has started and displays its port number. If Windows Firewall asks, allow Joplin to listen on this port.
 4. Note the port number in the status. It's usually **41184**, but if that port is in use, Joplin uses another one.
 5. Under **Advanced options**, click **Copy token** next to **Authorization token**.
    Joplin copies your token and shows the message **Token has been copied to the clipboard!**
