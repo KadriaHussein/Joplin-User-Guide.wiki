@@ -1,7 +1,5 @@
 **[[Home]]**
 
-**[Video: Create Your First Note](https://youtu.be/KETi-r-WyO0)**
-
 ### Getting Started
 - [[What Is Joplin]]
 - [[How to Install Joplin on Windows]]
@@ -24,3 +22,6 @@
 ### For Developers
 - [[How to Enable the Joplin Data API]]
 - [Joplin Data API Reference (SwaggerHub)](https://app.swaggerhub.com/apis/freelance-38c-f17/Joplin-Data-API/1.0.0)
+
+### Video Tutorial
+- [Create Your First Notebook, Note, and Tag](https://youtu.be/KETi-r-WyO0)
