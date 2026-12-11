@@ -13,6 +13,16 @@ If you're a developer, you can also use the separate API reference for the Jopli
 
 If you're new to Joplin, begin with [[What Is Joplin]], then follow [[How to Install Joplin on Windows]] and [[How to Create a Note]].
 
+## Video Tutorial
+
+### Create Your First Notebook, Note, and Tag
+
+Watch this two-minute tutorial to learn how to create a notebook, write a note, and organize it with a tag in Joplin Desktop for Windows.
+
+[![Watch the Joplin Desktop instructional tutorial](https://img.youtube.com/vi/KETi-r-WyO0/hqdefault.jpg)](https://www.youtube.com/watch?v=KETi-r-WyO0)
+
+**[Watch the video on YouTube](https://youtu.be/KETi-r-WyO0)**
+
 ## Documentation Topics
 
 The topics follow the order in which you learn Joplin, from installing it to keeping your notes safe. The last group is for developers.
